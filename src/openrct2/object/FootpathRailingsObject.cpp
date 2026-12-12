@@ -96,6 +96,7 @@ namespace OpenRCT2
                 {
                     { "hasSupportImages", RailingEntryFlag::hasSupportBaseSprite },
                     { "hasElevatedPathImages", RailingEntryFlag::drawPathOverSupports },
+                    { "noQueueBanner", RailingEntryFlag::noQueueBanner },
                     { "directionalSupports", RailingEntryFlag::directionalSupports },
                     { "wideRailings", RailingEntryFlag::wideRailings },
                 });
